@@ -1,0 +1,278 @@
+{
+  "Andaman and Nicobar Islands": [
+    "Port Blair"
+  ],
+  "Andhra Pradesh": [
+    "Visakhapatnam",
+    "Vijayawada",
+    "Guntur",
+    "Nellore"
+  ],
+  "Arunachal Pradesh": [
+    "Itanagar",
+    "Naharlagun"
+  ],
+  "Assam": [
+    "Guwahati",
+    "Silchar",
+    "Dibrugarh"
+  ],
+  "Bihar": [
+    "Patna",
+    "Gaya",
+    "Bhagalpur"
+  ],
+  "Chandigarh": [
+    "Chandigarh"
+  ],
+  "Chhattisgarh": [
+    "Raipur",
+    "Bhilai",
+    "Bilaspur"
+  ],
+  "Daman and Diu": [
+    "Daman",
+    "Silvassa"
+  ],
+  "Delhi": [
+    "New Delhi",
+    "Rohini",
+    "Dwarka"
+  ],
+  "Goa": [
+    "Panaji",
+    "Vasco da Gama"
+  ],
+  "Gujarat": [
+    "Ahmedabad",
+    "Surat",
+    "Vadodara",
+    "Rajkot"
+  ],
+  "Haryana": [
+    "Faridabad",
+    "Gurgaon",
+    "Hisar",
+    "Rohtak",
+    "Panipat",
+    "Karnal",
+    "Sonipat",
+    "Yamunanagar",
+    "Panchkula",
+    "Bhiwani",
+    "Bahadurgarh",
+    "Jind",
+    "Sirsa",
+    "Thanesar",
+    "Kaithal",
+    "Palwal",
+    "Rewari",
+    "Hansi",
+    "Narnaul",
+    "Fatehabad",
+    "Gohana",
+    "Tohana",
+    "Narwana",
+    "Mandi Dabwali",
+    "Charkhi Dadri",
+    "Shahbad",
+    "Pehowa",
+    "Samalkha",
+    "Pinjore",
+    "Ladwa",
+    "Sohna",
+    "Safidon",
+    "Taraori",
+    "Mahendragarh",
+    "Ratia",
+    "Rania",
+    "Sarsod"
+  ],
+  "Himachal Pradesh": [
+    "Shimla",
+    "Manali",
+    "Dharamshala"
+  ],
+  "Jammu and Kashmir": [
+    "Srinagar",
+    "Jammu"
+  ],
+  "Jharkhand": [
+    "Ranchi",
+    "Jamshedpur",
+    "Dhanbad"
+  ],
+  "Karnataka": [
+    "Bengaluru",
+    "Mysore",
+    "Hubli",
+    "Mangalore"
+  ],
+  "Kerala": [
+    "Thiruvananthapuram",
+    "Kochi",
+    "Kozhikode",
+    "Thrissur",
+    "Alappuzha",
+    "Kasaragod"
+  ],
+  "Lakshadweep": [
+    "Kavaratti"
+  ],
+  "Madhya Pradesh": [
+    "Bhopal",
+    "Indore",
+    "Jabalpur",
+    "Morena",
+    "Damoh",
+    "Balaghat",
+    "Chhindwara",
+    "Seoni",
+    "Shivpuri",
+    "Bhind",
+    "Singrauli"
+  ],
+  "Maharashtra": [
+    "Mumbai",
+    "Pune",
+    "Nagpur",
+    "Nashik",
+    "Bhandara",
+    "Washim"
+  ],
+  "Manipur": [
+    "Imphal"
+  ],
+  "Meghalaya": [
+    "Shillong"
+  ],
+  "Mizoram": [
+    "Aizawl"
+  ],
+  "Nagaland": [
+    "Kohima",
+    "Dimapur"
+  ],
+  "Odisha": [
+    "Bhubaneswar",
+    "Cuttack",
+    "Rourkela",
+    "Rayagada",
+    "Jharsuguda"
+  ],
+  "Puducherry": [
+    "Puducherry",
+    "Karaikal"
+  ],
+  "Punjab": [
+    "Amritsar",
+    "Ludhiana",
+    "Jalandhar",
+    "Bathinda",
+    "Fatehgarh Sahib"
+  ],
+  "Rajasthan": [
+    "Jaipur",
+    "Jodhpur",
+    "Udaipur",
+    "Kota",
+    "Alwar",
+    "Banswara"
+  ],
+  "Sikkim": [
+    "Gangtok"
+  ],
+  "Tamil Nadu": [
+    "Chennai",
+    "Coimbatore",
+    "Madurai",
+    "Tiruchirappalli",
+    "Salem",
+    "Tirunelveli",
+    "Tiruppur",
+    "Nagercoil",
+    "Thanjavur",
+    "Vellore",
+    "Kancheepuram",
+    "Erode",
+    "Tiruvannamalai",
+    "Pollachi",
+    "Rajapalayam",
+    "Sivakasi",
+    "Pudukkottai",
+    "Nagapattinam",
+    "Viluppuram",
+    "Cuddalore",
+    "Thiruvarur"
+  ],
+  "Telangana": [
+    "Hyderabad",
+    "Warangal",
+    "Nizamabad",
+    "Adilabad",
+    "Karimnagar",
+    "Khammam",
+    "Medak"
+  ],
+  "Tripura": [
+    "Agartala"
+  ],
+  "Uttar Pradesh": [
+    "Lucknow",
+    "Kanpur",
+    "Varanasi",
+    "Agra",
+    "Allahabad",
+    "Pilibhit",
+    "Firozabad",
+    "Kaushambi",
+    "Pratapgarh",
+    "Gorakhpur",
+    "Azamgarh",
+    "Deoria",
+    "Mirzapur",
+    "Ballia",
+    "Sitapur",
+    "Shrawasti",
+    "Sultanpur",
+    "Barabanki",
+    "Moradabad",
+    "Jaunpur",
+    "Farrukhabad",
+    "Amethi",
+    "Ambedkar Nagar",
+    "Faizabad",
+    "Chitrakoot",
+    "Etawah",
+    "Kanpur Dehat",
+    "Hardoi",
+    "Hamirpur",
+    "Mahoba",
+    "Jalaun",
+    "Kushinagar",
+    "Lakhimpur Kheri",
+    "Bahraich",
+    "Balrampur",
+    "Gonda",
+    "Basti",
+    "Sant Kabir Nagar",
+    "Shahjahanpur",
+    "Kheri",
+    "Unnao",
+    "Raebareli",
+    "Kanpur Nagar",
+    "Ghaziabad"
+  ],
+  "Uttarakhand": [
+    "Dehradun",
+    "Haridwar",
+    "Haldwani",
+    "Bageshwar"
+  ],
+  "West Bengal": [
+    "Kolkata",
+    "Howrah",
+    "Asansol",
+    "South 24 Parganas"
+  ]
+}

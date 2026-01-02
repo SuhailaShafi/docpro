@@ -1,0 +1,60 @@
+name: docpro
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+8
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.18.1
+  http: ^1.4.0
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.5.3
+  image_picker: ^1.1.2
+  file_picker: ^10.2.0
+  razorpay_flutter: ^1.4.0
+  intl_phone_field: ^3.2.0
+  intl_phone_number_input: ^0.7.4
+  connectivity_plus: ^6.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.6
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/amd.png
+    - assets/icon/calendar_icon.png
+    - assets/icon/consult_icon.png
+    - assets/icon/earnings_icon.png
+    - assets/icon/help_icon.png
+    - assets/icon/notifications_icon.png
+    - assets/icon/patient_stories_icon.png
+    - assets/icon/patients_icon.png
+    - assets/icon/profile_icon.png
+    - assets/icon/reach_icon.png
+    - assets/icon/settings_icon.png
+    - assets/icon/answer_question_icon.png
+    - assets/icon/appointments_icon.png
+    - assets/state_cities.json
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/amd.png"
+  remove_alpha_ios: true
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/icon/proper_splash_screen_1080x1920.jpeg
+  android: true
+  ios: true
+

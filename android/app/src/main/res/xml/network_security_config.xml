@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+        This is the recommended configuration. It specifically trusts your domain for
+        both secure (HTTPS) and, for development, insecure (HTTP) traffic.
+    -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">skyblue-rail-928107.hostingersite.com</domain>
+        <!-- This section helps with SSL certificate trust issues -->
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </domain-config>
+
+    <!--
+        This is the default rule for all other domains. It's a good security practice.
+    -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
